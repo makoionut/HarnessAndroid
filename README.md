@@ -85,6 +85,28 @@ graph TD
 
 ---
 
+## 🤖 AI Agent Workflow (3 Operating Modes)
+
+Autonomous work is structured in three strictly separated modes, each with its own protocol under `.agent/rules/` and a mandatory **Human Gate** before moving forward:
+
+```mermaid
+graph LR
+    SW[Mode 1: SPEC_WRITER<br/>Design Only] -->|Human Gate:<br/>spec approval| PL[Mode 2: PLANNER<br/>Implementation Planning]
+    PL -->|Human Gate:<br/>plan approval| IM[Mode 3: IMPLEMENTER<br/>Coding & Testing]
+    IM -->|Verification harness| DONE([Feature Complete])
+```
+
+| Mode | Protocol | Input | Output | Restriction |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. SPEC_WRITER** | `SPEC_WRITER.md` | Feature request | `.agent/specs/<feature_name>.md` (EARS notation) | No source code — only `.agent/specs/` |
+| **2. PLANNER** | `PLANNER.md` | Approved spec | `.agent/plans/<feature_name>.md` (task breakdown with REQ traceability) | No source code — only `.agent/plans/` |
+| **3. IMPLEMENTER** | `IMPLEMENTER.md` | Approved spec **and** plan | Implementation + unit tests across Clean Architecture layers | Must pass the verification harness |
+
+- **Spec traceability**: every plan task references the requirements (REQ-xx) it implements; a requirement with no task stops the process.
+- **Human Gates**: neither implementation nor planning proceeds without explicit written approval from the user in the current conversation.
+
+---
+
 ## 🧰 Technology Stack & Bundles
 
 Centralized in `gradle/libs.versions.toml`:

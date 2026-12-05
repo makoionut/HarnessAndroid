@@ -1,7 +1,7 @@
 # Protocol: IMPLEMENTER (Coding & Testing Mode)
 
 ## Preconditions & Scope
-- **Precondition**: The user has explicitly reviewed and approved `.agent/specs/<feature_name>.md`. "Explicit approval" means a written message from the user in the current conversation approving that spec.
+- **Precondition**: The user has explicitly reviewed and approved BOTH `.agent/specs/<feature_name>.md` AND `.agent/plans/<feature_name>.md`. "Explicit approval" means a written message from the user in the current conversation approving that spec and that plan.
 - **Scope**: Implement the approved design across Clean Architecture layers, write Unit Tests, run the verification harness, and update memory.
 - **Spec Changes**: If implementation reveals the spec is wrong or incomplete, STOP, report the gap, and return to SPEC_WRITER for re-approval. Do not silently deviate.
 

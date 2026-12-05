@@ -1,7 +1,7 @@
 # Protocol: SPEC_WRITER (Design Only Mode)
 
 ## Trigger & Scope
-- **Trigger**: Activated when the user asks to design, plan, or specify a feature.
+- **Trigger**: Activated when the user asks to design or specify a feature. (For implementation planning of an already-approved spec, see [PLANNER.md](PLANNER.md).)
 - **Scope**: Create or update the feature specification file in `.agent/specs/<feature_name>.md` using `.agent/specs/TEMPLATE_SPEC.md` as the base.
 
 ## Rules & Constraints
