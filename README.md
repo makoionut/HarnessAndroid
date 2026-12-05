@@ -138,6 +138,25 @@ Never merge without passing the golden triad:
 
 ---
 
+## ✏️ Renaming the Project
+
+This is a template — make it yours. Run the interactive rename script from the project root to fully rebrand it (project name, base package, `applicationId`, namespaces, source directories and the `Application` class):
+
+```bash
+./rename-project.sh
+```
+
+It will prompt for the new project name and base package, show a summary, and ask for confirmation. Non-interactive usage is also supported:
+
+```bash
+./rename-project.sh --name "MyApp" --package com.example.myapp
+./rename-project.sh --dry-run   # preview the changes without applying them
+```
+
+> ⚠️ The script requires a clean git working tree (it uses `git mv` to preserve file history). After renaming, run `./gradlew clean assembleDebug` and the verification harness.
+
+---
+
 ## 🛠️ Guide: Spun-up a New Feature Module
 
 > 💡 **Tip**: You can follow the manual example below step-by-step, or simply ask your AI coding agent to generate and wire the new feature module for you automatically!
