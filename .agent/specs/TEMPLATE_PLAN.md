@@ -1,7 +1,7 @@
 # Implementation Plan: [Feature Name]
 
 ## 1. Inputs
-- **Approved Spec**: `.agent/specs/[feature_name].md`
+- **Approved Spec**: `.agent/outputs/spec/[feature_name].md`
 - **Spec Approval**: [Date + written approval reference from the user]
 - **Module**: `:features:[module_name]`
 

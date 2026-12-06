@@ -98,8 +98,8 @@ graph LR
 
 | Mode | Protocol | Input | Output | Restriction |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. SPEC_WRITER** | `SPEC_WRITER.md` | Feature request | `.agent/specs/<feature_name>.md` (EARS notation) | No source code — only `.agent/specs/` |
-| **2. PLANNER** | `PLANNER.md` | Approved spec | `.agent/plans/<feature_name>.md` (task breakdown with REQ traceability) | No source code — only `.agent/plans/` |
+| **1. SPEC_WRITER** | `SPEC_WRITER.md` | Feature request | `.agent/outputs/spec/<feature_name>.md` (EARS notation) | No source code — only `.agent/outputs/spec/` |
+| **2. PLANNER** | `PLANNER.md` | Approved spec | `.agent/outputs/plans/<feature_name>.md` (task breakdown with REQ traceability) | No source code — only `.agent/outputs/plans/` |
 | **3. IMPLEMENTER** | `IMPLEMENTER.md` | Approved spec **and** plan | Implementation + unit tests across Clean Architecture layers | Must pass the verification harness |
 
 - **Spec traceability**: every plan task references the requirements (REQ-xx) it implements; a requirement with no task stops the process.
